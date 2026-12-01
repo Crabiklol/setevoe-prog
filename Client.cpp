@@ -58,7 +58,7 @@ int main() {
 		std::getline(std::cin, password);
 	} while (password.empty());
 	std::string userInfo = username + ":" + password;
-	int userInfoSend = send(listenSocket, userInfo.c_str(), (int)userInfo.size(), 0);
+	int userInfoSend = send(listenSocket, username.c_str(), username.size(), 0);
 
 	char responceBuffer[4096];
 	int bytesRecieved;
